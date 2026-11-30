@@ -1,0 +1,132 @@
+{
+  "Tomato_Bacterial_spot": {
+    "display_name": "Bacterial Spot",
+    "symptoms": [
+      "Small, dark brown or black circular spots on leaves",
+      "Spots have a yellow halo around the edges",
+      "Water-soaked appearance on affected areas",
+      "Spots start as circular lesions 1-3mm in diameter",
+      "Can merge together to form larger necrotic areas",
+      "Affected leaves may turn yellow and drop",
+      "Fruit develops raised, corky spots",
+      "Spots have a greasy appearance when wet"
+    ]
+  },
+  "Tomato_Early_blight": {
+    "display_name": "Early Blight",
+    "symptoms": [
+      "Brown spots with concentric ring patterns on lower leaves",
+      "Spots start on oldest leaves and progress upward",
+      "Yellow halo develops around infected spots",
+      "Spots gradually enlarge to 1-3cm diameter",
+      "Characteristic target-like appearance with alternating rings",
+      "Severely infected leaves turn yellow and drop",
+      "Stems may show elongated lesions",
+      "Disease appears in late spring to early summer"
+    ]
+  },
+  "Tomato_Late_blight": {
+    "display_name": "Late Blight",
+    "symptoms": [
+      "Water-soaked spots on leaves, stems, and fruit",
+      "Spots have concentric ring patterns similar to early blight",
+      "White fungal mold appears on lower leaf surface",
+      "Spots develop rapidly during cool, wet weather",
+      "Infected leaves collapse and turn black",
+      "Entire plant can wilt rapidly under severe infection",
+      "Fruit develops large, dark, greasy sunken spots",
+      "Disease spreads quickly in high humidity conditions"
+    ]
+  },
+  "Tomato_Leaf_Mold": {
+    "display_name": "Leaf Mold",
+    "symptoms": [
+      "Pale yellow to light green spots on upper leaf surface",
+      "Pale yellow-brown fuzzy fungal growth on lower surface",
+      "Spots start on lower leaves and move upward",
+      "Affected leaves may curl, twist, or distort",
+      "Yellow spots gradually enlarge to 1cm or more",
+      "Severe infection causes premature leaf drop",
+      "White to gray mold growth gives leaves dusty appearance",
+      "Affected leaves gradually turn brown and wither"
+    ]
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "display_name": "Septoria Leaf Spot",
+    "symptoms": [
+      "Small circular spots with dark borders on leaves",
+      "Spots have distinctive gray centers with dark margins",
+      "Spots 2-8mm in diameter with concentric rings",
+      "Black pycnidia visible in center of spots",
+      "Affects lower leaves first, progressing upward",
+      "Heavy defoliation in severe infections",
+      "Spots appear throughout growing season",
+      "Disease favored by warm, wet conditions"
+    ]
+  },
+  "Tomato_Spider_mites": {
+    "display_name": "Spider Mites",
+    "symptoms": [
+      "Fine webbing visible on leaves and stems",
+      "Yellow stippling or speckled appearance on leaves",
+      "Leaves turn bronzed or reddish in severe cases",
+      "Affected leaves curl and become brittle",
+      "Mites visible with magnification on leaf undersides",
+      "Damage typically starts on lower leaves",
+      "Severe webbing can cover entire plant",
+      "More common in hot, dry conditions"
+    ]
+  },
+  "Tomato_Target_spot": {
+    "display_name": "Target Spot",
+    "symptoms": [
+      "Distinct target-like spots with concentric rings",
+      "Spots have dark borders with light centers",
+      "Spots appear on leaves, stems, and fruit",
+      "Spots typically 1-2cm in diameter",
+      "Yellow halo develops around infected areas",
+      "Spots coalesce to form large necrotic patches",
+      "Severe defoliation of infected plants",
+      "Favors warm, humid growing conditions"
+    ]
+  },
+  "Tomato_Yellow_leaf_curl_virus": {
+    "display_name": "Yellow Leaf Curl Virus",
+    "symptoms": [
+      "Leaves curl upward with yellow interveinal discoloration",
+      "Leaflets become thick and brittle",
+      "Lower leaves show yellow coloration first",
+      "Severely curled leaves reduced in size",
+      "Fruit production severely reduced",
+      "Plants become stunted and grow abnormally",
+      "Visible leaf curl is most distinctive symptom",
+      "Symptoms appear 2-4 weeks after infection"
+    ]
+  },
+  "Tomato_Mosaic_virus": {
+    "display_name": "Mosaic Virus",
+    "symptoms": [
+      "Light and dark green mosaic pattern on leaves",
+      "Leaves may have raised, bumpy texture",
+      "Stunted growth and reduced leaf size",
+      "Yellow or white patches between leaf veins",
+      "Fruit shows yellow or light colored spots",
+      "May cause leaf distortion and curling",
+      "Systemic infection throughout plant",
+      "Most apparent on young growing leaves"
+    ]
+  },
+  "Healthy_tomato": {
+    "display_name": "Healthy Tomato",
+    "symptoms": [
+      "Uniform green leaf color without spots or discoloration",
+      "Smooth leaf edges without curling or distortion",
+      "Healthy growth and normal plant development",
+      "No visible fungal growth or webbing",
+      "No yellowing or necrotic lesions",
+      "Robust stem structure without lesions",
+      "Normal fruit development and coloration",
+      "Plant is actively growing and flowering"
+    ]
+  }
+}

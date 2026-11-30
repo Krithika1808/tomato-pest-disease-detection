@@ -1,0 +1,274 @@
+{
+  "Tomato_Bacterial_spot": {
+    "display_name": "Bacterial Spot",
+    "description": "Bacterial disease causing dark spots with yellow halos on leaves and fruits.",
+    "severity": {
+      "low": "Less than 20% leaf area affected",
+      "medium": "20-50% leaf area affected",
+      "high": "More than 50% leaf area affected"
+    },
+    "organic_remedies": [
+      "Spray copper-based bactericide every 7-10 days",
+      "Remove and destroy infected leaves immediately",
+      "Avoid overhead irrigation \u2014 water at base only",
+      "Apply neem oil spray in early morning",
+      "Maintain proper spacing for air circulation"
+    ],
+    "chemical_remedies": [
+      "Apply Copper Oxychloride 50WP at 3g per litre",
+      "Spray Streptomycin Sulphate 90SP at 200ppm",
+      "Use bactericide containing Kasugamycin"
+    ],
+    "prevention": [
+      "Use certified disease-free seeds",
+      "Rotate crops every season",
+      "Avoid working in wet fields",
+      "Disinfect tools with bleach solution"
+    ]
+  },
+  "Tomato_Early_blight": {
+    "display_name": "Early Blight",
+    "description": "Fungal disease causing concentric ring patterns on older leaves.",
+    "severity": {
+      "low": "1-3 spots per leaf",
+      "medium": "4-10 spots per leaf",
+      "high": "Leaves yellowing and dying"
+    },
+    "organic_remedies": [
+      "Remove lower infected leaves immediately",
+      "Apply compost tea spray weekly",
+      "Spray baking soda solution 1 tbsp per litre",
+      "Use copper fungicide spray",
+      "Mulch around plants to prevent soil splash"
+    ],
+    "chemical_remedies": [
+      "Apply Mancozeb 75WP at 2.5g per litre every 7 days",
+      "Use Chlorothalonil 75WP at 2g per litre",
+      "Apply Azoxystrobin 23SC at 1ml per litre"
+    ],
+    "prevention": [
+      "Stake plants to improve air circulation",
+      "Water early morning so leaves dry quickly",
+      "Remove plant debris after harvest",
+      "Use resistant varieties"
+    ]
+  },
+  "Tomato_Late_blight": {
+    "display_name": "Late Blight",
+    "description": "Serious fungal disease causing water-soaked lesions \u2014 can destroy entire crop.",
+    "severity": {
+      "low": "Small water-soaked spots on leaves",
+      "medium": "Large brown patches on leaves and stems",
+      "high": "Entire plant collapsing \u2014 act immediately"
+    },
+    "organic_remedies": [
+      "URGENT: Remove all infected plants immediately",
+      "Spray copper fungicide every 5-7 days",
+      "Apply Bordeaux mixture copper sulphate and lime",
+      "Avoid wetting foliage when watering",
+      "Improve drainage around plants"
+    ],
+    "chemical_remedies": [
+      "Apply Metalaxyl and Mancozeb at 2.5g per litre urgently",
+      "Use Cymoxanil and Mancozeb at 2.5g per litre",
+      "Spray Dimethomorph 50WP at 1g per litre"
+    ],
+    "prevention": [
+      "Monitor weather \u2014 spreads in cool wet conditions",
+      "Apply preventive fungicide before rainy season",
+      "Use certified resistant seed varieties",
+      "Destroy all crop debris after season"
+    ]
+  },
+  "Tomato_Leaf_Mold": {
+    "display_name": "Leaf Mold",
+    "description": "Fungal disease causing yellow patches on upper leaf and olive-green mold below.",
+    "severity": {
+      "low": "Yellow spots on few leaves",
+      "medium": "Many leaves affected with mold",
+      "high": "Severe mold \u2014 leaves dying rapidly"
+    },
+    "organic_remedies": [
+      "Improve greenhouse ventilation immediately",
+      "Reduce humidity below 85 percent",
+      "Remove and burn all infected leaves",
+      "Apply neem oil spray every 7 days",
+      "Space plants wider for better airflow"
+    ],
+    "chemical_remedies": [
+      "Apply Chlorothalonil 75WP at 2g per litre",
+      "Use Mancozeb 75WP at 2.5g per litre",
+      "Spray Copper hydroxide at 3g per litre"
+    ],
+    "prevention": [
+      "Maintain humidity below 85 percent in greenhouse",
+      "Use drip irrigation only",
+      "Prune lower leaves regularly",
+      "Choose resistant varieties for greenhouse"
+    ]
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "display_name": "Septoria Leaf Spot",
+    "description": "Fungal disease causing small circular spots with dark borders and light centers.",
+    "severity": {
+      "low": "Few spots on lower leaves only",
+      "medium": "Spots spreading to middle leaves",
+      "high": "Widespread \u2014 leaves turning yellow"
+    },
+    "organic_remedies": [
+      "Remove infected lower leaves immediately",
+      "Apply copper-based fungicide spray",
+      "Use compost mulch around base",
+      "Avoid overhead watering",
+      "Spray garlic extract solution weekly"
+    ],
+    "chemical_remedies": [
+      "Apply Mancozeb 75WP at 2.5g per litre every 7-10 days",
+      "Use Chlorothalonil 75WP at 2g per litre",
+      "Apply Thiophanate-methyl at 1g per litre"
+    ],
+    "prevention": [
+      "Crop rotation every season",
+      "Remove all debris at end of season",
+      "Stake plants to keep off ground",
+      "Use certified disease-free transplants"
+    ]
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "display_name": "Spider Mites",
+    "description": "Tiny pests causing yellow stippling on leaves with fine webbing underneath.",
+    "severity": {
+      "low": "Light stippling on few leaves",
+      "medium": "Widespread stippling with visible webbing",
+      "high": "Severe damage \u2014 leaves bronze and dry"
+    },
+    "organic_remedies": [
+      "Spray strong water jet on underside of leaves",
+      "Apply neem oil spray every 5-7 days",
+      "Use insecticidal soap spray",
+      "Introduce predatory mites",
+      "Spray garlic and chili extract solution"
+    ],
+    "chemical_remedies": [
+      "Apply Abamectin 1.8EC at 0.5ml per litre",
+      "Use Spiromesifen 22.9SC at 0.8ml per litre",
+      "Spray Propargite 57EC at 2ml per litre"
+    ],
+    "prevention": [
+      "Avoid dusty conditions \u2014 mites thrive in dust",
+      "Maintain proper plant nutrition",
+      "Regular monitoring of underside of leaves",
+      "Avoid excessive nitrogen fertilizer"
+    ]
+  },
+  "Tomato__Target_Spot": {
+    "display_name": "Target Spot",
+    "description": "Fungal disease producing circular spots with concentric rings like a target.",
+    "severity": {
+      "low": "Few spots on older leaves",
+      "medium": "Multiple spots \u2014 leaves yellowing",
+      "high": "Severe defoliation occurring"
+    },
+    "organic_remedies": [
+      "Remove infected leaves and dispose safely",
+      "Apply copper-based fungicide",
+      "Improve air circulation by pruning",
+      "Avoid wet conditions on leaves",
+      "Use compost to improve plant immunity"
+    ],
+    "chemical_remedies": [
+      "Apply Azoxystrobin 23SC at 1ml per litre",
+      "Use Boscalid and Pyraclostrobin at 0.8g per litre",
+      "Spray Chlorothalonil 75WP at 2g per litre"
+    ],
+    "prevention": [
+      "Regular scouting for early detection",
+      "Balanced fertilization \u2014 avoid excess nitrogen",
+      "Remove lower leaves touching soil",
+      "Crop rotation every 2-3 seasons"
+    ]
+  },
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "display_name": "Yellow Leaf Curl Virus",
+    "description": "Viral disease spread by whiteflies causing upward curling and yellowing.",
+    "severity": {
+      "low": "Few leaves curling at top",
+      "medium": "Widespread curling \u2014 stunted growth",
+      "high": "Severe stunting \u2014 may not recover"
+    },
+    "organic_remedies": [
+      "Remove infected plants immediately",
+      "Control whitefly population urgently",
+      "Install yellow sticky traps for whiteflies",
+      "Apply neem oil to control whiteflies",
+      "Use reflective mulch to repel whiteflies"
+    ],
+    "chemical_remedies": [
+      "No cure \u2014 focus on whitefly control",
+      "Apply Imidacloprid 17.8SL at 0.3ml per litre",
+      "Use Thiamethoxam 25WG at 0.3g per litre",
+      "Spray Spirotetramat 150OD at 1ml per litre"
+    ],
+    "prevention": [
+      "Use virus-resistant tomato varieties",
+      "Install insect-proof nets in seedling stage",
+      "Remove infected plants immediately",
+      "Plant border crops to trap whiteflies"
+    ]
+  },
+  "Tomato__Tomato_mosaic_virus": {
+    "display_name": "Tomato Mosaic Virus",
+    "description": "Viral disease causing mosaic pattern of light and dark green on leaves.",
+    "severity": {
+      "low": "Light mosaic pattern on young leaves",
+      "medium": "Distorted leaves \u2014 reduced growth",
+      "high": "Severe distortion \u2014 fruit affected"
+    },
+    "organic_remedies": [
+      "Remove and destroy infected plants",
+      "Wash hands before handling plants",
+      "Disinfect all tools with bleach solution",
+      "Control aphids and thrips",
+      "Do not smoke near plants"
+    ],
+    "chemical_remedies": [
+      "No cure available for viral infection",
+      "Control vectors with Imidacloprid 17.8SL",
+      "Apply mineral oil spray to reduce spread",
+      "Use Thiamethoxam for aphid control"
+    ],
+    "prevention": [
+      "Use certified virus-free seeds",
+      "Plant resistant varieties",
+      "Wash hands before handling plants",
+      "Remove weeds that host the virus"
+    ]
+  },
+  "Tomato_healthy": {
+    "display_name": "Healthy Plant",
+    "description": "Your tomato plant appears healthy! No disease detected.",
+    "severity": {
+      "low": "Plant is healthy",
+      "medium": "Plant is healthy",
+      "high": "Plant is healthy"
+    },
+    "organic_remedies": [
+      "Continue regular watering schedule",
+      "Apply compost or organic fertilizer monthly",
+      "Monitor weekly for early signs of disease",
+      "Maintain proper spacing for airflow",
+      "Remove yellowing leaves promptly"
+    ],
+    "chemical_remedies": [
+      "Preventive copper spray every 2 weeks in rainy season",
+      "Apply balanced NPK fertilizer as needed",
+      "Use micronutrient spray if needed"
+    ],
+    "prevention": [
+      "Water consistently \u2014 avoid drought stress",
+      "Stake plants for support",
+      "Rotate crops next season",
+      "Keep field clean of debris and weeds"
+    ]
+  }
+}
